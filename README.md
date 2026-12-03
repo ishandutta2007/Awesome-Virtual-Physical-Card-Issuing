@@ -1,6 +1,14 @@
-# Awesome-Virtual-Physical-Card-Issuing
+![Awesome Virtual & Physical Card Issuing Banner](assets/banner.svg)
 
-## Top Virtual & Physical Card Issuing Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 💳 Awesome-Virtual-Physical-Card-Issuing
+
+## 🌐 Top Virtual & Physical Card Issuing Ecosystem
 
 
 
@@ -28,7 +36,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
@@ -40,101 +48,52 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global virtual card issuing market is valued at **$19.9B–$27.7B in provider/software revenue** (2025–2026, with **$5.2T–$6.4T in gross transaction value**), projected to exceed **$76B in revenue** by the early 2030s. The sector exhibits a **hybrid structure**: **highly concentrated** at the foundational infrastructure and card-network layer (dominated by Visa, Mastercard, and major processors like Marqeta and Adyen), yet **moderately to highly fragmented** at the application and BaaS layer, where numerous specialized fintechs compete across verticals like expense management, travel, and embedded finance.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Issuing](https://stripe.com/issuing)** | Card issuing API with instant virtual card creation, real-time authorization webhooks, MCC-based spending controls, and Stripe Connect integration. | $0/mo + $0.10/virtual card, $3.50/standard physical card | Free forever Test Mode (unlimited test cards & simulations); $0/mo platform fee | ~$159B–$200B+ valuation (~$6.8B 2025 rev) |
+| **[Adyen Issuing](https://www.adyen.com/issuing)** | Card issuing within Adyen's unified payments platform for payouts, expense management, and embedded finance. | Interchange++ + ~$0.10–$0.25/card creation (for Adyen merchants) | Free forever sandbox test environment (unlimited test cards & transactions) | ~$40B+ market cap (€2.36B 2025 net rev) |
+| **[Galileo (SoFi)](https://www.galileo-ft.com/)** | Full-stack payments processing and card issuing platform with program management, ledger, and risk services. | Starts ~$2,500–$5,000/mo minimum + per-auth/card fees | Free developer sandbox (unlimited API testing, no time limit; live requires underwriting) | ~$17B–$18B parent market cap ($3.61B 2025 SoFi rev) |
+| **[Nium](https://www.nium.com/)** | Global payments and card issuing platform with cross-border capabilities for payouts, travel, and expense programs. | Starts ~$1,000+/mo platform fee + per-card & FX fees | Free sandbox API access upon registration (no time limit; live requires KYB) | $1.4B valuation ($200M+ ARR) |
+| **[Marqeta](https://www.marqeta.com/)** | Enterprise card issuing platform with granular card lifecycle configuration, tokenization, and sandbox environments. | Starts ~$2,000+/mo minimum + per-transaction fees | Free forever developer sandbox (unlimited test cards, simulated auths & webhooks) | ~$1.0B–$1.8B market cap ($625M 2025 net rev) |
+| **[Unit](https://www.unit.co/)** | Banking-as-a-service platform bundling card issuing with deposit accounts and lending for embedded banking. | Starts ~$1,500–$2,500/mo platform fee + per-account/card fees | Free forever sandbox (up to 100 test customers/cards; live requires bank underwriting) | $1.2B valuation (>$100B annual TPV) |
+| **[Lithic](https://www.lithic.com/)** | Developer-first card issuing API with clean REST interface, single-request virtual cards, and typed Node.js SDK. | $0/mo Starter tier + ~$0.10/virtual card | Free forever Sandbox ($0/mo, instant self-serve API, unlimited test cards) | $800M valuation (~$20M est. rev) |
+| **[Highnote](https://www.highnote.com/)** | Modern card issuing and program management platform with APIs for card creation, spending controls, and ledgering. | Starts ~$1,000+/mo platform tier + per-card/tokenization fees | Free developer sandbox (unlimited test API calls & simulated programs, no time limit) | $750M–$781M valuation ($150M gross rev run rate) |
+| **[Enfuce](https://enfuce.com/)** | Nordic Issuer-as-a-Service (IaaS) platform providing Visa and Mastercard programs with turnkey compliance and BIN sponsorship. | Starts ~€2,000+/mo + setup & per-card fees | Free sandbox demo environment upon request (time-limited POC evaluation) | ~$248M valuation ($10M–$50M est. rev) |
+| **[Wallester](https://wallester.com/)** | European card issuing and expense management platform offering Visa card programs with white-label options. | €0/mo Free plan (€0.35/extra virtual card/mo); paid tiers from €199/mo | Free forever plan: up to 300 virtual Visa cards, unlimited physical cards & API access | Private (€17.2M 2025 audited rev) |
 
 
 
-- **[Stripe Issuing](https://stripe.com/issuing)**  
+## 🛠️ Open-Source GitHub Projects
 
-  Card issuing API with instant virtual card creation, real-time authorization webhooks, MCC-based spending controls, and integration with Stripe Connect for platform models. The most accessible entry point for developers; no minimum volume or BIN sponsorship required .
+- **[Stripe Issuing & Treasury Sample (stripe-samples/issuing-treasury)](https://github.com/stripe-samples/issuing-treasury)** [![GitHub Stars](https://img.shields.io/github/stars/stripe-samples/issuing-treasury?style=social&color=white)](https://github.com/stripe-samples/issuing-treasury/stargazers)  
+  Official Stripe sample demonstrating how to build a commercial card issuing and embedded finance platform using Stripe Issuing and Treasury APIs.
 
+- **[Stripe Issuing Real-Time Authorizations (stripe-samples/issuing)](https://github.com/stripe-samples/issuing)** [![GitHub Stars](https://img.shields.io/github/stars/stripe-samples/issuing?style=social&color=white)](https://github.com/stripe-samples/issuing/stargazers)  
+  Official Stripe sample showing how to integrate Stripe Issuing to process real-time card authorization webhooks.
 
+- **[TPT Pay (tpt-solutions/tpt-payments)](https://github.com/tpt-solutions/tpt-payments)** [![GitHub Stars](https://img.shields.io/github/stars/tpt-solutions/tpt-payments?style=social&color=white)](https://github.com/tpt-solutions/tpt-payments/stargazers)  
+  MIT/Apache-2.0 dual-licensed, self-hostable payment platform positioned as an open-source Stripe alternative. Includes a **`CardNetworkAdapter` interface** with a `SandboxAdapter` for testing; `BankSponsorAdapter` and `DirectAcquiringAdapter` are **planned, not built**. **Not production-ready**—useful as a reference architecture for ledger and adapter design, not as a card issuing platform.
 
-- **[Marqeta](https://www.marqeta.com/)**  
+- **[Cards402 (CTX-com/Cards402)](https://github.com/CTX-com/Cards402)** [![GitHub Stars](https://img.shields.io/github/stars/CTX-com/Cards402?style=social&color=white)](https://github.com/CTX-com/Cards402/stargazers)  
+  Open-source backend for issuing **virtual Visa cards to AI agents** funded via USDC/XLM on Stellar. Includes Soroban smart contract, policy engine (spend limits, approval flows), and TypeScript SDK with MCP server. **Caveat**: The fulfillment engine that obtains cards from upstream providers is a **separate private service**.
 
-  Enterprise card issuing platform with granular card product configuration (card lifecycle, service codes, expiration offsets, fulfillment BIN prefixes, digital wallet tokenization); sandbox environments for public evaluation and private customer integration . Powers many large fintech and neobank programs.
+- **[Card Management SDK Android (network-international/card-management-sdk-android)](https://github.com/network-international/card-management-sdk-android)** [![GitHub Stars](https://img.shields.io/github/stars/network-international/card-management-sdk-android?style=social&color=white)](https://github.com/network-international/card-management-sdk-android/stargazers)  
+  Android SDKs to help card issuers consume Network International's card management APIs from mobile applications.
 
+- **[MEET (manu-p-1/meet)](https://github.com/manu-p-1/meet)** [![GitHub Stars](https://img.shields.io/github/stars/manu-p-1/meet?style=social&color=white)](https://github.com/manu-p-1/meet/stargazers)  
+  Structured, plan-based expense management platform powered by Marqeta's modern card issuing API (1st Place Marqeta Payments Hackathon).
 
+- **[CardBank (messaoudsoufiane/CardBank)](https://github.com/messaoudsoufiane/CardBank)** [![GitHub Stars](https://img.shields.io/github/stars/messaoudsoufiane/CardBank?style=social&color=white)](https://github.com/messaoudsoufiane/CardBank/stargazers)  
+  Academic Spring Boot project (Java 17) for managing bank accounts and **physical/virtual cards**; generates card numbers, CVCs, creation/expiration dates, and supports JWT authentication. **Explicitly academic**, not production software—no card network integration, BIN management, or real authorization flows.
 
-- **[Lithic](https://www.lithic.com/)**  
-
-  Developer-first card issuing API with a clean REST interface; virtual cards can be created in a single request and used immediately. Sandbox and production environments with API keys; the `lithic` Node.js SDK provides typed methods for card creation and management .
-
-
-
-- **[Galileo (SoFi)](https://www.galileo-ft.com/)**  
-
-  Payments processing and card issuing platform offering program management, ledger, and risk services; often used by neobanks and fintechs needing a full-stack processor relationship.
-
-
-
-- **[Adyen Issuing](https://www.adyen.com/issuing)**  
-
-  Card issuing within Adyen's unified payments platform; enables platforms to create virtual and physical cards for payouts, expense management, and embedded finance use cases.
-
-
-
-- **[Highnote](https://www.highnote.com/)**  
-
-  Modern card issuing and program management platform with a focus on developer experience and embedded finance; offers APIs for card creation, spending controls, and ledger management.
-
-
-
-- **[Unit](https://www.unit.co/)**  
-
-  Banking-as-a-service platform with card issuing alongside deposit accounts and lending; targets fintechs building embedded banking products.
-
-
-
-- **[Wallester](https://wallester.com/)**  
-
-  European card issuing and expense management platform; offers Visa card programs with white-label options for businesses.
-
-
-
-- **[Enfuce](https://enfuce.com/)**  
-
-  Nordic card issuing and processing platform with a focus on sustainability and compliance; provides Visa and Mastercard programs for fintechs and enterprises.
-
-
-
-- **[Nium](https://www.nium.com/)**  
-
-  Global payments and card issuing platform with cross-border capabilities; supports virtual card issuance for payouts, travel, and expense use cases across multiple regions.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[TPT Pay (tpt-solutions/tpt-payments)](https://github.com/tpt-solutions/tpt-payments)**  
-
-  MIT/Apache-2.0 dual-licensed, self-hostable payment platform positioned as an open-source Stripe alternative. Includes a **`CardNetworkAdapter` interface** with a `SandboxAdapter` for testing; `BankSponsorAdapter` and `DirectAcquiringAdapter` are **planned, not built**. Project status is **pre-release**: payment intents are "in progress," API compatibility is "planned," and the credit chain is a simulator with no consensus or networking . **Not production-ready**—useful as a reference architecture for ledger and adapter design, not as a card issuing platform.
-
-
-
-- **[CardBank (messaoudsoufiane)](https://github.com/messaoudsoufiane/CardBank)**  
-
-  Academic Spring Boot project (Java 17) for managing bank accounts and **physical/virtual cards**; generates card numbers, CVCs, creation/expiration dates, and supports JWT authentication. **Explicitly academic**, not production software—no card network integration, BIN management, or real authorization flows .
-
-
-
-- **[Cards402 (CTX-com)](https://github.com/CTX-com/Cards402)**  
-
-  Open-source backend for issuing **virtual Visa cards to AI agents** funded via USDC/XLM on Stellar. Includes Soroban smart contract, policy engine (spend limits, approval flows), and TypeScript SDK with MCP server. **Caveat**: The fulfillment engine that actually obtains cards from upstream providers is a **separate private service** not included in the repository. This is a proxy/orchestration layer, not a card issuer .
-
-
-
-- **[Elia CLI (@eliahq/cli)](https://www.npmjs.com/package/@eliahq/cli)**  
-
-  MIT-licensed command-line interface for Elia Pay (a commercial card issuing platform). Supports listing, creating, suspending, and canceling virtual/physical cards in **sandbox and live environments**. This is a **client SDK for a SaaS provider**, not a self-hosted issuing platform .
-
-
-
-- **[Stripe Platform Issuing Demo (kater-stripe)](https://github.com/kater-stripe/platform-issuing)**  
-
-  MIT-licensed demo application showcasing **Stripe Connect + Issuing** integration for virtual card creation, MCC-based spending controls, real-time authorization webhooks, and transaction monitoring. **A demonstration, not an issuing platform**—it requires a Stripe account with Issuing enabled and delegates all card issuing to Stripe .
+- **[Stripe Platform Issuing Demo (kater-stripe/platform-issuing)](https://github.com/kater-stripe/platform-issuing)** [![GitHub Stars](https://img.shields.io/github/stars/kater-stripe/platform-issuing?style=social&color=white)](https://github.com/kater-stripe/platform-issuing/stargazers)  
+  MIT-licensed demo application showcasing **Stripe Connect + Issuing** integration for virtual card creation, MCC-based spending controls, real-time authorization webhooks, and transaction monitoring. **A demonstration, not an issuing platform**.
 
 
 
@@ -152,7 +111,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -170,7 +129,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -188,9 +147,19 @@ Star the repo if you find it useful!
 
 
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Virtual-Physical-Card-Issuing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Virtual-Physical-Card-Issuing&type=date&legend=top-left)
+
+## ☕ Support
+
+Thank you for exploring **Awesome-Virtual-Physical-Card-Issuing**! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new entries or updates
+- 📢 **Sharing** it with fellow fintech developers and product leads
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
 ---
-
-
 
 **Made for fintech developers, product leads, and engineers evaluating card issuing infrastructure.**  
 
