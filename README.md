@@ -71,28 +71,28 @@ The global virtual card issuing market is valued at **$19.9B–$27.7B in provide
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Stripe Issuing & Treasury Sample (stripe-samples/issuing-treasury)](https://github.com/stripe-samples/issuing-treasury)** [![GitHub Stars](https://img.shields.io/github/stars/stripe-samples/issuing-treasury?style=social&color=white)](https://github.com/stripe-samples/issuing-treasury/stargazers)  
+- **[Stripe Issuing & Treasury Sample (stripe-samples/issuing-treasury)](https://github.com/stripe-samples/issuing-treasury)** [![GitHub_Stars](https://img.shields.io/github/stars/stripe-samples/issuing-treasury?style=social&color=white)](https://github.com/stripe-samples/issuing-treasury/stargazers)  
   Official Stripe sample demonstrating how to build a commercial card issuing and embedded finance platform using Stripe Issuing and Treasury APIs.
 
-- **[Stripe Issuing Real-Time Authorizations (stripe-samples/issuing)](https://github.com/stripe-samples/issuing)** [![GitHub Stars](https://img.shields.io/github/stars/stripe-samples/issuing?style=social&color=white)](https://github.com/stripe-samples/issuing/stargazers)  
+- **[Stripe Issuing Real-Time Authorizations (stripe-samples/issuing)](https://github.com/stripe-samples/issuing)** [![GitHub_Stars](https://img.shields.io/github/stars/stripe-samples/issuing?style=social&color=white)](https://github.com/stripe-samples/issuing/stargazers)  
   Official Stripe sample showing how to integrate Stripe Issuing to process real-time card authorization webhooks.
 
-- **[TPT Pay (tpt-solutions/tpt-payments)](https://github.com/tpt-solutions/tpt-payments)** [![GitHub Stars](https://img.shields.io/github/stars/tpt-solutions/tpt-payments?style=social&color=white)](https://github.com/tpt-solutions/tpt-payments/stargazers)  
+- **[TPT Pay (tpt-solutions/tpt-payments)](https://github.com/tpt-solutions/tpt-payments)** [![GitHub_Stars](https://img.shields.io/github/stars/tpt-solutions/tpt-payments?style=social&color=white)](https://github.com/tpt-solutions/tpt-payments/stargazers)  
   MIT/Apache-2.0 dual-licensed, self-hostable payment platform positioned as an open-source Stripe alternative. Includes a **`CardNetworkAdapter` interface** with a `SandboxAdapter` for testing; `BankSponsorAdapter` and `DirectAcquiringAdapter` are **planned, not built**. **Not production-ready**—useful as a reference architecture for ledger and adapter design, not as a card issuing platform.
 
-- **[Cards402 (CTX-com/Cards402)](https://github.com/CTX-com/Cards402)** [![GitHub Stars](https://img.shields.io/github/stars/CTX-com/Cards402?style=social&color=white)](https://github.com/CTX-com/Cards402/stargazers)  
+- **[Cards402 (CTX-com/Cards402)](https://github.com/CTX-com/Cards402)** [![GitHub_Stars](https://img.shields.io/github/stars/CTX-com/Cards402?style=social&color=white)](https://github.com/CTX-com/Cards402/stargazers)  
   Open-source backend for issuing **virtual Visa cards to AI agents** funded via USDC/XLM on Stellar. Includes Soroban smart contract, policy engine (spend limits, approval flows), and TypeScript SDK with MCP server. **Caveat**: The fulfillment engine that obtains cards from upstream providers is a **separate private service**.
 
-- **[Card Management SDK Android (network-international/card-management-sdk-android)](https://github.com/network-international/card-management-sdk-android)** [![GitHub Stars](https://img.shields.io/github/stars/network-international/card-management-sdk-android?style=social&color=white)](https://github.com/network-international/card-management-sdk-android/stargazers)  
+- **[Card Management SDK Android (network-international/card-management-sdk-android)](https://github.com/network-international/card-management-sdk-android)** [![GitHub_Stars](https://img.shields.io/github/stars/network-international/card-management-sdk-android?style=social&color=white)](https://github.com/network-international/card-management-sdk-android/stargazers)  
   Android SDKs to help card issuers consume Network International's card management APIs from mobile applications.
 
-- **[MEET (manu-p-1/meet)](https://github.com/manu-p-1/meet)** [![GitHub Stars](https://img.shields.io/github/stars/manu-p-1/meet?style=social&color=white)](https://github.com/manu-p-1/meet/stargazers)  
+- **[MEET (manu-p-1/meet)](https://github.com/manu-p-1/meet)** [![GitHub_Stars](https://img.shields.io/github/stars/manu-p-1/meet?style=social&color=white)](https://github.com/manu-p-1/meet/stargazers)  
   Structured, plan-based expense management platform powered by Marqeta's modern card issuing API (1st Place Marqeta Payments Hackathon).
 
-- **[CardBank (messaoudsoufiane/CardBank)](https://github.com/messaoudsoufiane/CardBank)** [![GitHub Stars](https://img.shields.io/github/stars/messaoudsoufiane/CardBank?style=social&color=white)](https://github.com/messaoudsoufiane/CardBank/stargazers)  
+- **[CardBank (messaoudsoufiane/CardBank)](https://github.com/messaoudsoufiane/CardBank)** [![GitHub_Stars](https://img.shields.io/github/stars/messaoudsoufiane/CardBank?style=social&color=white)](https://github.com/messaoudsoufiane/CardBank/stargazers)  
   Academic Spring Boot project (Java 17) for managing bank accounts and **physical/virtual cards**; generates card numbers, CVCs, creation/expiration dates, and supports JWT authentication. **Explicitly academic**, not production software—no card network integration, BIN management, or real authorization flows.
 
-- **[Stripe Platform Issuing Demo (kater-stripe/platform-issuing)](https://github.com/kater-stripe/platform-issuing)** [![GitHub Stars](https://img.shields.io/github/stars/kater-stripe/platform-issuing?style=social&color=white)](https://github.com/kater-stripe/platform-issuing/stargazers)  
+- **[Stripe Platform Issuing Demo (kater-stripe/platform-issuing)](https://github.com/kater-stripe/platform-issuing)** [![GitHub_Stars](https://img.shields.io/github/stars/kater-stripe/platform-issuing?style=social&color=white)](https://github.com/kater-stripe/platform-issuing/stargazers)  
   MIT-licensed demo application showcasing **Stripe Connect + Issuing** integration for virtual card creation, MCC-based spending controls, real-time authorization webhooks, and transaction monitoring. **A demonstration, not an issuing platform**.
 
 
